@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1E4594&text=Gustavo%20Costa&fontColor=e6edf3&fontSize=44&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20Mobile%20%C2%B7%20Web%20%C2%B7%20Testes%20%C2%B7%20DevOps&descAlignY=58&descSize=16" width="100%" alt="Gustavo Costa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1E4594&text=Gustavo%20Costa&fontColor=e6edf3&fontSize=44&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20Mobile%20%C2%B7%20Web%20%C2%B7%20Testes%20%C2%B7%20DevOps&descAlignY=58&descSize=16" width="100%" alt="Gustavo Cavalcanti de Melo Costa" />
 
 </div>
 
