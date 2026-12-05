@@ -1,15 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1E4594&text=Gustavo%20Costa&fontColor=e6edf3&fontSize=44&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20Web%20%C2%B7%20Testes%20%C2%B7%20DevOps&descAlignY=58&descSize=16" width="100%" alt="Gustavo Costa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1E4594&text=Gustavo%20Costa&fontColor=e6edf3&fontSize=44&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20Mobile%20%C2%B7%20Web%20%C2%B7%20Testes%20%C2%B7%20DevOps&descAlignY=58&descSize=16" width="100%" alt="Gustavo Costa" />
 
 </div>
 
 ### Olá, eu sou o Gustavo Cavalcanti de Melo Costa 👋
 
-Estudo e pratico **engenharia de software**. Gosto de construir aplicações web completas, com regras de negócio bem definidas, **testes automatizados** e ambientes reproduzíveis com **Docker**.
+Estudo e pratico **engenharia de software**. Gosto de construir aplicações completas — do app mobile ao banco de dados — com regras de negócio bem definidas, **testes automatizados** e ambientes reproduzíveis com **Docker**.
 
-- 🏆 Hoje estou desenvolvendo, em equipe, o site da **Copa FEDEPE de Egames**
-- 🧪 Me preocupo com qualidade: testes unitários, cenários **BDD (Gherkin)** e segurança no banco (**RLS**)
+- ⚡ Estou desenvolvendo o **Thunder**, um app de corrida em React Native + Supabase
+- 💇 Construí o **Bella**, um sistema de gestão de salão com recepcionista virtual no WhatsApp (n8n + IA)
+- 🏆 Participo, em equipe, do site da **Copa FEDEPE de Egames**
+- 🧪 Me preocupo com qualidade: testes unitários, testes de integração, segurança no banco (**RLS**) e CI
 - 🧱 Tenho base em **estruturas de dados em C** e **POO em Python**
 - 📫 Contato: **gustavocavalcantimc@gmail.com**
 
@@ -19,14 +21,65 @@ Estudo e pratico **engenharia de software**. Gosto de construir aplicações web
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,c,python&theme=dark" alt="Linguagens" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,docker,nodejs,vitest,git,github&theme=dark" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,nodejs,express&theme=dark" alt="Front-end, mobile e back-end" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,docker,jest,vitest,git,github&theme=dark" alt="Banco, testes e ferramentas" />
 </p>
+
+Também uso **React Native + Expo**, **n8n** (automações) e **PostGIS**.
 
 ---
 
-### ⭐ Projeto em destaque
+### ⭐ Projetos em destaque
 
 <table>
+<tr>
+<td width="60%">
+
+#### [⚡ Thunder](https://github.com/gustavo123c/Thunder)
+
+App de corrida para **iPhone e Android**, feito para corredores brasileiros:
+
+- Gravação por **GPS offline-first** (funciona com a tela bloqueada e sem internet)
+- Evolução, recordes, medalhas e retrospectiva por semana, mês e ano
+- **Treinos que se ajustam às dores** marcadas num corpo 3D interativo
+- Feed, grupos com código de convite e ranking semanal
+- Testes com Jest, **testes SQL de RLS** e CI no GitHub Actions
+
+`React Native` `Expo` `TypeScript` `Supabase` `PostGIS` `Mapbox` `three.js`
+
+<a href="https://github.com/gustavo123c/Thunder"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1E4594?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório" /></a>
+
+</td>
+<td width="40%" align="center">
+
+<a href="https://github.com/gustavo123c/Thunder">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavo123c&repo=Thunder&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=6882B7&icon_color=E8B030" alt="Thunder" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="60%">
+
+#### 💇 Bella — gestão de salão + WhatsApp
+
+Sistema completo para salão de beleza, com recepcionista virtual:
+
+- Painel com agenda, clientes, profissionais, serviços e **financeiro**
+- API com **bloqueio de horários sobrepostos direto no banco** (PostgreSQL)
+- Login seguro: bcrypt, cookie httpOnly, rate limit e auditoria
+- **Atendente no WhatsApp com IA** (n8n + Gemini), que agenda, transcreve áudios e envia lembretes
+- Deploy com **Docker Compose** + Nginx e teste ponta a ponta
+
+`React` `Vite` `Node.js` `Express` `PostgreSQL` `n8n` `Docker`
+
+</td>
+<td width="40%" align="center">
+
+🔒 *Código privado*
+
+</td>
+</tr>
 <tr>
 <td width="60%">
 
@@ -57,9 +110,9 @@ Feita com **HTML, CSS e JavaScript puros**, sem etapa de build:
 
 | Projeto | Sobre | Stack |
 |---|---|---|
-| [projeto-vitrine](https://github.com/gustavo123c/projeto-vitrine) | Base de gestão de tarefas com Postgres/Supabase + RLS, testes com Vitest, BDD e Docker Compose | JavaScript · SQL · Docker |
-| [Estrutura-de-Dados](https://github.com/gustavo123c/Estrutura-de-Dados) | Implementações de estruturas de dados | C |
-| [fittrackMob](https://github.com/gustavo123c/fittrackMob) | Aplicativo mobile | TypeScript |
+| [Teste-Adapt](https://github.com/gustavo123c/Teste-Adapt) | Testes automatizados e QA do **Adapt**, sistema de adaptação de provas para alunos neurodivergentes (Projeto Integrador UNICAP) | Next.js · Jest · Testing Library |
+| [Projeto-Estrutura](https://github.com/gustavo123c/Projeto-Estrutura) | Tabela hash com endereçamento linear para cadastro e login de usuários | C |
+| [fittrackMob](https://github.com/gustavo123c/fittrackMob) | App mobile de registro de treinos (arquivado) | React Native · TypeScript |
 
 ---
 
